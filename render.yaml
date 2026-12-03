@@ -1,0 +1,33 @@
+# Render Blueprint for the group accounts dashboard.
+# Render will ask for the values marked "sync: false" when you create the Blueprint.
+# Never put real secrets in this file - it is public on GitHub.
+services:
+  - type: web
+    name: gg-group-dashboard
+    runtime: node
+    rootDir: group-consolidation
+    plan: starter            # paid plan: needed for the persistent disk and so it never sleeps
+    region: frankfurt        # closest Render region to the UK
+    buildCommand: echo ok    # no packages to install
+    startCommand: node server.js
+    disk:
+      name: dashboard-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_VERSION
+        value: "20"
+      - key: DATA_DIR
+        value: /var/data
+      - key: XERO_SCOPES
+        value: offline_access accounting.reports.trialbalance.read accounting.settings.read
+      - key: APP_PASSWORD
+        sync: false          # a long password; everyone uses it to open the site
+      - key: XERO_CLIENT_ID
+        sync: false
+      - key: XERO_CLIENT_SECRET
+        sync: false
+      - key: XERO_REDIRECT_URI
+        sync: false          # https://gg-group-dashboard.onrender.com/auth/callback (check the real address after first deploy)
