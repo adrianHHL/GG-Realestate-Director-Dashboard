@@ -1,0 +1,80 @@
+{
+  "groupName": "Harbourside Group (demo)",
+  "tolerance": 1,
+  "entities": {
+    "demo-org-01": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-02": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-03": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-04": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-05": {
+      "ownership": 0.5,
+      "include": true
+    },
+    "demo-org-06": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-07": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-08": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-09": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-10": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-11": {
+      "ownership": 0.5,
+      "include": true
+    },
+    "demo-org-12": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-13": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-14": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-15": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-16": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-17": {
+      "ownership": 1,
+      "include": true
+    },
+    "demo-org-18": {
+      "ownership": 1,
+      "include": true
+    }
+  },
+  "fyEndMonth": 3,
+  "buildings": ""
+}

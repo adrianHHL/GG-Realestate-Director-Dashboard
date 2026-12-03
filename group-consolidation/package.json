@@ -1,0 +1,15 @@
+{
+  "name": "group-consolidation",
+  "version": "0.27.18",
+  "description": "Consolidated group accounts and dashboard across many Xero organisations",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node server.js --demo",
+    "test": "node test/engine.test.js && node test/smoke.test.js && node test/post.test.js && node test/tx.test.js && node test/portfolio.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
