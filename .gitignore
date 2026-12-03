@@ -1,0 +1,11 @@
+# Never commit real data or secrets (Xero tokens, client secret, every company's books)
+data/
+.env
+.env.*
+!.env.example
+tokens.json
+
+# Dependencies and OS clutter
+node_modules/
+.DS_Store
+Thumbs.db
